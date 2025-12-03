@@ -1,0 +1,68 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f5f5;
+  }
+  
+  .message-box,
+  .form-container {
+    max-width: 400px;
+    margin: 80px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+  }
+  
+  .message-box h1,
+  .form-container h1 {
+    margin-bottom: 20px;
+  }
+  
+  .links a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #1976d2;
+  }
+  
+  .links a:hover {
+    text-decoration: underline;
+  }
+  
+  .field {
+    margin-bottom: 15px;
+    text-align: left;
+  }
+  
+  .field label {
+    display: block;
+    margin-bottom: 5px;
+  }
+  
+  .field input[type="text"],
+  .field input[type="password"] {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+  }
+  
+  .submit-btn {
+    padding: 8px 16px;
+    border: none;
+    cursor: pointer;
+    background-color: #1976d2;
+    color: #fff;
+    border-radius: 4px;
+  }
+  
+  .submit-btn:hover {
+    background-color: #145ca3;
+  }
+  
+  #error-message {
+    display: none;
+    color: red;
+    margin-top: 10px;
+  }
+  
